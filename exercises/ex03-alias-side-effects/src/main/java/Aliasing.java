@@ -57,6 +57,6 @@ public class Aliasing {
         for(int i=0;i<arr.length;i++) {
             copy[i] = arr[i]+amount;
         }
-        return new int[1];
+        return copy;
     }
 }
